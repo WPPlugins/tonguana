@@ -1,0 +1,1507 @@
+# Copyright (C) 2026 Write & Grow
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Tonguana 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tonguana\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T09:13:19+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: tonguana\n"
+
+#. Plugin Name of the plugin
+#: tonguana.php
+#: src/Admin/Privacy.php:55
+msgid "Tonguana"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: tonguana.php
+msgid "https://tonguana.com/"
+msgstr ""
+
+#. Description of the plugin
+#: tonguana.php
+msgid "Multilingual pages, posts and WooCommerce products, with every translation kept in your own database and no per-word fees."
+msgstr ""
+
+#. Author of the plugin
+#: tonguana.php
+msgid "Write & Grow"
+msgstr ""
+
+#. Author URI of the plugin
+#: tonguana.php
+msgid "https://writeandgrow.com/"
+msgstr ""
+
+#: src/Accessibility/Report.php:90
+#: src/Accessibility/Report.php:94
+msgid "Accessibility"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: src/Accessibility/Report.php:158
+#, php-format
+msgid "The page returned HTTP %d."
+msgstr ""
+
+#: src/Accessibility/Report.php:212
+#: src/Admin/SettingsPage.php:694
+#: src/WooCommerce/PagesAdmin.php:155
+msgid "You are not allowed to manage languages."
+msgstr ""
+
+#: src/Accessibility/Report.php:224
+msgid "Checks that visitors using screen readers hear each language correctly: that every page says which language it is in, that language links have a name that can be read out (not only a flag), and that image descriptions (alt text) were translated."
+msgstr ""
+
+#: src/Accessibility/Report.php:228
+msgid "Run checks"
+msgstr ""
+
+#: src/Accessibility/Report.php:229
+msgid "Loads your home page in each language from this site. Nothing is sent to another service."
+msgstr ""
+
+#. translators: %s: date and time.
+#: src/Accessibility/Report.php:237
+#, php-format
+msgid "Last run: %s"
+msgstr ""
+
+#: src/Accessibility/Report.php:248
+msgid "Pages"
+msgstr ""
+
+#: src/Accessibility/Report.php:249
+#: src/Accessibility/Report.php:300
+#: src/Admin/Coverage.php:359
+#: src/Admin/PostsAdmin.php:277
+#: src/Admin/SettingsPage.php:211
+#: src/Admin/SettingsPage.php:257
+#: src/Admin/TermsAdmin.php:93
+#: src/Admin/TermsAdmin.php:115
+#: src/Frontend/Switcher.php:241
+#: src/Frontend/Switcher.php:247
+#: src/WooCommerce/Orders.php:213
+#: src/WooCommerce/Orders.php:217
+msgid "Language"
+msgstr ""
+
+#: src/Accessibility/Report.php:249
+msgid "Page language (lang attribute)"
+msgstr ""
+
+#: src/Accessibility/Report.php:249
+msgid "Language links"
+msgstr ""
+
+#. translators: %s: error message.
+#: src/Accessibility/Report.php:255
+#, php-format
+msgid "Could not load the page: %s"
+msgstr ""
+
+#: src/Accessibility/Report.php:262
+msgid "Missing."
+msgstr ""
+
+#. translators: %s: language tag.
+#: src/Accessibility/Report.php:262
+#, php-format
+msgid "The theme’s <html> element has no lang attribute; it should be \"%s\". Themes add it with language_attributes() in header.php."
+msgstr ""
+
+#: src/Accessibility/Report.php:264
+msgid "Wrong."
+msgstr ""
+
+#. translators: 1: lang attribute found, 2: expected language tag.
+#: src/Accessibility/Report.php:264
+#, php-format
+msgid "The page says \"%1$s\", but it is in \"%2$s\"."
+msgstr ""
+
+#: src/Accessibility/Report.php:268
+msgid "No problems found."
+msgstr ""
+
+#. translators: %s: link address.
+#: src/Accessibility/Report.php:274
+#, php-format
+msgid "A link to %s has nothing a screen reader can say, such as a flag with no alt text. Show the language name, or give the image alt text with the name."
+msgstr ""
+
+#. translators: %s: link address.
+#: src/Accessibility/Report.php:276
+#, php-format
+msgid "A link to %s has no lang attribute, so its name is read with the page’s pronunciation. Add lang=\"…\" to the link."
+msgstr ""
+
+#: src/Accessibility/Report.php:284
+msgid "The language switcher included with Tonguana always shows names as text, with lang attributes. Problems in this column usually come from a theme’s or another plugin’s switcher."
+msgstr ""
+
+#: src/Accessibility/Report.php:293
+msgid "Image descriptions"
+msgstr ""
+
+#. translators: %d: number of translations.
+#: src/Accessibility/Report.php:296
+#, php-format
+msgid "Every image description was translated, in the latest %d translations."
+msgstr ""
+
+#: src/Accessibility/Report.php:299
+msgid "These translations have images whose alt text is the same as in the original. Translate them on the Translate screen, or ignore those that are names that stay the same in every language."
+msgstr ""
+
+#: src/Accessibility/Report.php:300
+#: src/Content/MetaFields.php:297
+msgid "Translation"
+msgstr ""
+
+#: src/Accessibility/Report.php:300
+msgid "Alt text"
+msgstr ""
+
+#: src/Admin/Coverage.php:212
+msgid "Add a second language to see how much of your content is translated."
+msgstr ""
+
+#. translators: %s: default language name.
+#: src/Admin/Coverage.php:216
+#, php-format
+msgid "How much of your content exists in each language. The percentage shows how much %s content (published or not) has a translation in that language, and \"missing\" counts what has none yet. \"Out of date\" counts translations whose original changed after they were made."
+msgstr ""
+
+#: src/Admin/Coverage.php:219
+#: src/Admin/SettingsPage.php:466
+msgid "Content"
+msgstr ""
+
+#: src/Admin/Coverage.php:220
+msgid "Categories, tags and other taxonomies"
+msgstr ""
+
+#: src/Admin/Coverage.php:225
+msgid "Type"
+msgstr ""
+
+#. translators: %s: percentage.
+#: src/Admin/Coverage.php:245
+#: src/Admin/Coverage.php:366
+#, php-format
+msgid "%s%%"
+msgstr ""
+
+#: src/Admin/Coverage.php:247
+msgid "complete"
+msgstr ""
+
+#. translators: %s: number of items.
+#: src/Admin/Coverage.php:250
+#, php-format
+msgid "%s missing"
+msgid_plural "%s missing"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of items.
+#: src/Admin/Coverage.php:261
+#, php-format
+msgid "%s out of date"
+msgid_plural "%s out of date"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Coverage.php:280
+#: src/Admin/SettingsPage.php:166
+msgid "Machine translation"
+msgstr ""
+
+#: src/Admin/Coverage.php:283
+msgid "No text has been sent to a machine translation service yet."
+msgstr ""
+
+#: src/Admin/Coverage.php:291
+msgid "Month"
+msgstr ""
+
+#: src/Admin/Coverage.php:291
+#: src/Admin/SettingsPage.php:391
+#: src/Admin/SettingsPage.php:466
+msgid "Service"
+msgstr ""
+
+#: src/Admin/Coverage.php:291
+msgid "Requests"
+msgstr ""
+
+#: src/Admin/Coverage.php:291
+msgid "Characters sent"
+msgstr ""
+
+#: src/Admin/Coverage.php:291
+msgid "Estimated cost"
+msgstr ""
+
+#: src/Admin/Coverage.php:302
+msgid "Billed by your AI provider"
+msgstr ""
+
+#: src/Admin/Coverage.php:307
+msgid "Estimates use each service’s list price per character (DeepL API Pro $25 and Google Cloud Translation $20 per million characters; DeepL API Free costs nothing) and may differ from your bill. AI providers bill by tokens: check their dashboard."
+msgstr ""
+
+#: src/Admin/Coverage.php:317
+msgid "Translation coverage"
+msgstr ""
+
+#: src/Admin/Coverage.php:359
+#: src/Admin/SettingsPage.php:490
+msgid "Translated"
+msgstr ""
+
+#: src/Admin/Coverage.php:359
+msgid "Missing"
+msgstr ""
+
+#: src/Admin/Coverage.php:359
+msgid "Out of date"
+msgstr ""
+
+#: src/Admin/Coverage.php:372
+msgid "See coverage by content type"
+msgstr ""
+
+#: src/Admin/NavMenusAdmin.php:31
+#: src/Compat/Elementor/SwitcherWidget.php:29
+#: src/Compat/Elementor/SwitcherWidget.php:67
+#: src/Frontend/Switcher.php:102
+msgid "Language switcher"
+msgstr ""
+
+#: src/Admin/NavMenusAdmin.php:45
+msgid "One link per language"
+msgstr ""
+
+#: src/Admin/NavMenusAdmin.php:48
+#: src/Admin/PostsAdmin.php:97
+#: src/Admin/PostsAdmin.php:101
+#: src/Admin/SettingsPage.php:104
+#: src/Admin/SettingsPage.php:105
+#: src/Admin/SettingsPage.php:162
+#: src/Admin/SettingsPage.php:180
+#: src/Admin/SettingsPage.php:466
+#: src/Admin/TermsAdmin.php:163
+msgid "Languages"
+msgstr ""
+
+#: src/Admin/NavMenusAdmin.php:55
+msgid "Add to menu"
+msgstr ""
+
+#: src/Admin/Notices.php:79
+msgid "Dismiss"
+msgstr ""
+
+#. translators: 1: language name, 2: post title.
+#: src/Admin/PostsAdmin.php:145
+#, php-format
+msgid "Edit the %1$s translation: %2$s"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/PostsAdmin.php:153
+#: src/Admin/TermsAdmin.php:210
+#, php-format
+msgid "Add a %s translation"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:193
+msgid "Filter by language"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:194
+msgid "All languages"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:250
+msgid "Showing translations whose original changed after they were translated. Open \"Translate\" on each to update the changed passages."
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:252
+#: src/Admin/PostsAdmin.php:264
+msgid "Show everything"
+msgstr ""
+
+#. translators: 1: default language name, 2: target language name.
+#: src/Admin/PostsAdmin.php:262
+#, php-format
+msgid "Showing %1$s content with no %2$s translation yet. Use the \"+\" links to add one."
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:290
+msgid "This content is in"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:294
+msgid "already translated"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:301
+msgid "Translations"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:308
+msgid "(no title)"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:309
+msgid "Side by side"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:310
+msgid "Unlink"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:312
+msgid "+ Add"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:313
+msgid "Translate side by side"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/PostsAdmin.php:318
+#, php-format
+msgid "Link an existing %s post by its id"
+msgstr ""
+
+#: src/Admin/PostsAdmin.php:319
+msgid "ID"
+msgstr ""
+
+#: src/Admin/Privacy.php:64
+msgid "Suggested text:"
+msgstr ""
+
+#: src/Admin/Privacy.php:64
+msgid "The language you read this site in is part of the page address. We do not use cookies to remember it."
+msgstr ""
+
+#: src/Admin/Privacy.php:65
+msgid "If your browser prefers a language this site is also available in, a notice may offer a link to it. If you dismiss the notice, your browser stores that choice (in its local storage, not in a cookie) so the notice is not shown again. It is not sent to us."
+msgstr ""
+
+#: src/Admin/Privacy.php:72
+msgid "an AI service"
+msgstr ""
+
+#. translators: %s: machine translation service name, e.g. "DeepL".
+#: src/Admin/Privacy.php:74
+#, php-format
+msgid "Some of the content on this site is translated with %s. When we translate a page, its text is sent to that service. No information about visitors is sent."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:147
+msgid "Tonguana is active. Add the languages your site will be available in to get started."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:149
+msgid "Add languages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:163
+msgid "Strings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:164
+msgid "Menus"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:165
+msgid "Coverage"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:167
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:203
+msgid "Site languages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:205
+msgid "No languages yet. Start with the language your existing content is written in: it becomes the default language, and all existing content is treated as written in it."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+#: src/Content/MetaFields.php:302
+msgid "Default"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+#: src/Admin/SettingsPage.php:268
+msgid "Native name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+#: src/Admin/SettingsPage.php:269
+msgid "Code"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+#: src/Admin/SettingsPage.php:269
+msgid "Locale"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+#: src/Admin/SettingsPage.php:269
+msgid "Right to left"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+msgid "Order"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:211
+#: src/Admin/SettingsPage.php:442
+msgid "Remove"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/SettingsPage.php:224
+#, php-format
+msgid "Make %s the default language"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/SettingsPage.php:229
+#, php-format
+msgid "Native name of %s"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/SettingsPage.php:232
+#, php-format
+msgid "Locale of %s"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/SettingsPage.php:235
+#, php-format
+msgid "%s is written right to left"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/SettingsPage.php:238
+#, php-format
+msgid "Position of %s"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/SettingsPage.php:243
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:248
+msgid "Removing a language keeps its content; it just stops being shown on the site."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:249
+msgid "Save languages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:253
+msgid "Add a language"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:257
+msgid "— Choose a language —"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:265
+msgid "Other (enter below)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:266
+msgid "Other language"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:267
+msgid "Name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:270
+msgid "The code appears in URLs (example.com/fr/) and cannot be changed later."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:271
+msgid "Add language"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:281
+msgid "Add a second language to translate site strings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:284
+msgid "Translations of the site title, tagline, and text registered by your theme or plugins. Leave a field empty to use the default language text."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:311
+msgid "Save strings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:321
+msgid "Add a \"Language switcher\" item to any menu from Appearance → Menus (Custom Links URL: #tonguana-switcher), or use the Language switcher block."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:323
+msgid "Block theme: translate each Navigation menu like a page (Appearance → Editor → Navigation, then the Language box). Each language then shows its own menu automatically."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:328
+msgid "Your theme has no menu locations, or the site has only one language."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:335
+msgid "Menu for each language"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:339
+msgid "Location"
+msgstr ""
+
+#. translators: 1: menu location, 2: language name.
+#: src/Admin/SettingsPage.php:354
+#, php-format
+msgid "%1$s menu in %2$s"
+msgstr ""
+
+#. translators: %s: menu name.
+#: src/Admin/SettingsPage.php:356
+#, php-format
+msgid "Same as default (%s)"
+msgstr ""
+
+#. translators: %s: menu name.
+#: src/Admin/SettingsPage.php:356
+msgid "Same as default"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:366
+msgid "Save menus"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:384
+msgid "Fill in translations automatically, one page or product at a time, from the Translate screen. You use your own account with the service, and pay it directly; Tonguana adds no fees or word limits."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:386
+msgid "The chosen service is not ready yet: add its key below, or connect a provider under Settings → Connectors."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:392
+msgid "None (translate by hand)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:403
+msgid "ready"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:409
+msgid "WordPress AI provider"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:411
+msgid "WordPress default"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:421
+msgid "Connect Anthropic (Claude), Google (Gemini), OpenAI or another provider with your own key in WordPress, then choose it here. With Anthropic, Claude Opus 5.5 is used."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:423
+msgid "Settings → Connectors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:426
+msgid "Needs WordPress 7.0 or later, with AI features enabled."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:431
+msgid "DeepL API key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:431
+msgid "From your DeepL account (free or Pro). Free keys end in “:fx”."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:432
+msgid "Google Cloud Translation API key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:432
+msgid "A Google Cloud API key with the Cloud Translation API enabled."
+msgstr ""
+
+#. translators: %s: last characters of the saved key.
+#: src/Admin/SettingsPage.php:439
+#, php-format
+msgid "Saved key ending in %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:444
+msgid "Leave empty to keep the saved key."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:447
+msgid "Save"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:458
+msgid "Data sent to services"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:459
+msgid "Nothing is sent anywhere until you choose a service above. After that, text is sent only when someone clicks \"Translate automatically\" (or runs the translate command): the passages of that one page that have no translation yet, and nothing about your visitors. Each request is listed here, without its text."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:462
+msgid "No requests yet."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:466
+msgid "Date"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:466
+msgid "Passages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:466
+msgid "Characters"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:466
+msgid "By"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:466
+msgid "Result"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:490
+msgid "Failed"
+msgstr ""
+
+#. translators: %d: number of requests kept.
+#: src/Admin/SettingsPage.php:495
+#, php-format
+msgid "The latest %d requests are kept. Monthly totals stay on the Coverage tab after the list is cleared."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:499
+msgid "Clear this list"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:520
+msgid "Language in URLs"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:521
+msgid "Folder: example.com/fr/about/ (recommended)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:522
+msgid "Query: example.com/about/?lang=fr"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:523
+msgid "The default language never has a prefix, so existing URLs keep working. Without pretty permalinks the query form is always used."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:527
+msgid "Translate these content types"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:527
+msgid "Content types"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:538
+msgid "Translate these taxonomies"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:538
+msgid "Taxonomies"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:546
+msgid "Suggest the visitor’s language"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:550
+msgid "Show a small, dismissible link to the page in the visitor’s browser language, when a translation exists."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:551
+msgid "Visitors are never redirected, so search engines and shared links always get the page they asked for. No cookie is set."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:554
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:732
+msgid "Saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:733
+msgid "Language added, with its WordPress translations."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:734
+msgid "Language added. Its WordPress translation files could not be installed automatically; install them from Dashboard → Updates, or WordPress text will show in the default language."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:735
+msgid "Choose a language, or select \"Other\" and fill in its details."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:736
+msgid "That language could not be added."
+msgstr ""
+
+#. translators: %s: term name.
+#: src/Admin/TermsAdmin.php:101
+#, php-format
+msgid "This will be a translation of “%s”."
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:89
+#: src/Admin/TranslationEditor.php:95
+#: src/Admin/TranslationEditor.php:193
+#: src/Content/MetaFields.php:289
+msgid "Translate"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/Admin/TranslationEditor.php:171
+#, php-format
+msgid "Translate into %s side by side"
+msgstr ""
+
+#. translators: %d: number of passages.
+#: src/Admin/TranslationEditor.php:173
+#, php-format
+msgid "%d passage changed since it was translated"
+msgid_plural "%d passages changed since they were translated"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/TranslationEditor.php:177
+msgid "Translate:"
+msgstr ""
+
+#. translators: %s: post title.
+#: src/Admin/TranslationEditor.php:205
+#, php-format
+msgid "Translate “%s”"
+msgstr ""
+
+#. translators: 1: source language, 2: target language.
+#: src/Admin/TranslationEditor.php:209
+#, php-format
+msgid "%1$s → %2$s"
+msgstr ""
+
+#. translators: 1: translated passages, 2: all passages.
+#: src/Admin/TranslationEditor.php:211
+#, php-format
+msgid "%1$d of %2$d passages translated"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:212
+msgid "Edit the original"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:214
+msgid "Open the translation in the editor"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:215
+msgid "View"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:220
+msgid "This translation was written in the editor. Saving here replaces its title, excerpt and content with the passages below; anything that is not translated below falls back to the original text."
+msgstr ""
+
+#. translators: 1: number of passages, 2: service name.
+#: src/Admin/TranslationEditor.php:229
+#, php-format
+msgid "Fill %1$d passage with %2$s"
+msgid_plural "Fill %1$d passages with %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/TranslationEditor.php:230
+msgid "Only empty and changed passages are filled. Review before publishing."
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:232
+msgid "Want a first draft filled in automatically?"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:232
+msgid "Set up machine translation"
+msgstr ""
+
+#. translators: %s: passage label, e.g. Paragraph.
+#: src/Admin/TranslationEditor.php:271
+#, php-format
+msgid "Translation of this %s"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:278
+msgid "Not translated yet, or changed in the original"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:281
+msgid "Keep HTML tags as they are and translate the text around them. Empty passages show the original text on the site."
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:282
+msgid "Save translation"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:282
+msgid "Save as draft"
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:286
+msgid "Save and publish"
+msgstr ""
+
+#. translators: %d: number of passages.
+#: src/Admin/TranslationEditor.php:338
+#, php-format
+msgid "%d passage filled. Review it before publishing."
+msgid_plural "%d passages filled. Review them before publishing."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/TranslationEditor.php:350
+msgid "That content cannot be translated."
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:353
+#: src/Translation/Translator.php:292
+msgid "Choose a language other than the content’s own."
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:356
+msgid "You are not allowed to translate this content into this language."
+msgstr ""
+
+#: src/Admin/TranslationEditor.php:417
+msgid "Translation saved."
+msgstr ""
+
+#: src/Cli/Command.php:78
+msgid "(none: default)"
+msgstr ""
+
+#: src/Cli/Command.php:109
+msgid "Language set."
+msgstr ""
+
+#: src/Cli/Command.php:136
+msgid "Linked."
+msgstr ""
+
+#: src/Cli/Command.php:158
+msgid "Unlinked."
+msgstr ""
+
+#: src/Cli/Command.php:186
+msgid "Add a language first."
+msgstr ""
+
+#: src/Cli/Command.php:194
+msgid "That post type is not translated."
+msgstr ""
+
+#. translators: %d: number of items.
+#: src/Cli/Command.php:203
+#, php-format
+msgid "%d item has no language."
+msgid_plural "%d items have no language."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of items, 2: language code.
+#: src/Cli/Command.php:213
+#, php-format
+msgid "%1$d item set to %2$s."
+msgid_plural "%1$d items set to %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: language code.
+#: src/Cli/Command.php:243
+#, php-format
+msgid "Unknown language \"%s\"."
+msgstr ""
+
+#: src/Cli/Command.php:332
+msgid "No such post."
+msgstr ""
+
+#. translators: 1: number of passages, 2: post id.
+#: src/Cli/Command.php:341
+#, php-format
+msgid "%1$d passage translated into post %2$d."
+msgid_plural "%1$d passages translated into post %2$d."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of sources.
+#: src/Cli/Command.php:372
+#, php-format
+msgid "Choose one of: %s."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Cli/Command.php:378
+#, php-format
+msgid "No %s data was found on this site."
+msgstr ""
+
+#. translators: 1: posts, 2: terms, 3: strings, 4: menus, 5: URL mode.
+#: src/Cli/Command.php:395
+#, php-format
+msgid "Posts (groups and single items): %1$d. Terms: %2$d. Site title and tagline translations: %3$d. Menus: %4$d. URLs: %5$s."
+msgstr ""
+
+#. translators: 1: languages, 2: posts, 3: post groups, 4: terms, 5: term groups, 6: strings, 7: menus.
+#: src/Cli/Command.php:417
+#, php-format
+msgid "Imported %1$d new languages, %2$d posts in %3$d groups, %4$d terms in %5$d groups, %6$d site title and tagline translations and %7$d menus."
+msgstr ""
+
+#. translators: 1: language name, 2: language code.
+#: src/Cli/LanguageCommand.php:124
+#, php-format
+msgid "Added %1$s (%2$s)."
+msgstr ""
+
+#. translators: %s: language code.
+#: src/Cli/LanguageCommand.php:145
+#, php-format
+msgid "Remove the language \"%s\"?"
+msgstr ""
+
+#. translators: %s: language code.
+#: src/Cli/LanguageCommand.php:154
+#, php-format
+msgid "Removed %s."
+msgstr ""
+
+#. translators: %s: language code.
+#: src/Cli/LanguageCommand.php:176
+#, php-format
+msgid "%s is now the default language."
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:73
+#: assets/js/switcher-block.js:35
+msgid "Style"
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:77
+#: assets/js/switcher-block.js:38
+msgid "List"
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:78
+#: assets/js/switcher-block.js:39
+msgid "Dropdown"
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:85
+#: assets/js/switcher-block.js:44
+msgid "Show"
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:89
+msgid "Name in the language (Français)"
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:90
+#: assets/js/switcher-block.js:48
+msgid "English name (French)"
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:91
+#: assets/js/switcher-block.js:49
+msgid "Code (FR)"
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:98
+#: assets/js/switcher-block.js:54
+msgid "Hide the current language"
+msgstr ""
+
+#: src/Compat/Elementor/SwitcherWidget.php:105
+msgid "Hide languages this page is not translated into"
+msgstr ""
+
+#: src/Content/MetaFields.php:290
+msgid "Copy (same in every language)"
+msgstr ""
+
+#: src/Content/MetaFields.php:291
+msgid "Use the translated item"
+msgstr ""
+
+#: src/Content/MetaFields.php:292
+msgid "Ignore"
+msgstr ""
+
+#. translators: %s: the default choice, e.g. "Translate".
+#: src/Content/MetaFields.php:299
+#, php-format
+msgid "What Tonguana does with this field in other languages. Default for this field type: %s."
+msgstr ""
+
+#: src/Content/Strings.php:81
+msgid "Other"
+msgstr ""
+
+#: src/Content/Strings.php:93
+msgid "Site"
+msgstr ""
+
+#: src/Content/Strings.php:96
+msgid "Site title"
+msgstr ""
+
+#: src/Content/Strings.php:102
+msgid "Tagline"
+msgstr ""
+
+#: src/Frontend/LanguageSuggestion.php:87
+msgid "Language suggestion"
+msgstr ""
+
+#: src/Frontend/LanguageSuggestion.php:88
+msgid "Close"
+msgstr ""
+
+#: src/Language/Language.php:81
+msgid "Language codes must look like \"fr\" or \"pt-br\": 2–3 letters, optionally followed by hyphenated subtags. They are limited to 20 characters."
+msgstr ""
+
+#: src/Language/Language.php:84
+msgid "Locales must look like \"fr_FR\" or \"pt_BR\"."
+msgstr ""
+
+#: src/Language/Language.php:87
+msgid "A language needs a name."
+msgstr ""
+
+#: src/Language/LanguageRegistry.php:119
+msgid "That language has already been added."
+msgstr ""
+
+#: src/Language/LanguageRegistry.php:136
+#: src/Language/LanguageRegistry.php:153
+#: src/Language/LanguageRegistry.php:171
+#: src/Translation/TranslationRepository.php:595
+#: src/Translation/Translator.php:244
+#: src/WooCommerce/Products.php:230
+msgid "That language does not exist."
+msgstr ""
+
+#: src/Language/LanguageRegistry.php:156
+msgid "Choose another default language before removing this one."
+msgstr ""
+
+#: src/MachineTranslation/DeepL.php:102
+msgid "DeepL returned an unexpected response."
+msgstr ""
+
+#: src/MachineTranslation/GoogleTranslate.php:89
+msgid "Google Cloud Translation returned an unexpected response."
+msgstr ""
+
+#. translators: 1: service name, 2: HTTP status code.
+#: src/MachineTranslation/HttpProvider.php:41
+#, php-format
+msgid "%1$s returned an error (HTTP %2$d)."
+msgstr ""
+
+#: src/MachineTranslation/HttpProvider.php:44
+msgid "Check the API key."
+msgstr ""
+
+#: src/MachineTranslation/HttpProvider.php:46
+msgid "The account’s quota or rate limit was reached."
+msgstr ""
+
+#: src/MachineTranslation/MachineTranslation.php:156
+msgid "Machine translation is not set up. Choose a service on Languages → Machine translation."
+msgstr ""
+
+#: src/MachineTranslation/WordPressAi.php:67
+msgid "WordPress AI (Settings → Connectors)"
+msgstr ""
+
+#: src/MachineTranslation/WordPressAi.php:181
+msgid "The AI provider returned a reply that could not be read. Try again."
+msgstr ""
+
+#: src/MachineTranslation/WordPressAi.php:191
+msgid "The AI provider left out part of the text. Try again."
+msgstr ""
+
+#: src/MachineTranslation/WordPressAi.php:248
+msgid "This WordPress has no AI client (WordPress 7.0 or later is needed)."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:61
+#: src/Migration/ImportScreen.php:104
+msgid "Import"
+msgstr ""
+
+#. translators: %s: plugin name, e.g. Polylang.
+#: src/Migration/ImportScreen.php:99
+#, php-format
+msgid "%s and Tonguana are both active. Two multilingual plugins filter the same pages and links, so the site may show the wrong language. Import its data into Tonguana, then deactivate it."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:119
+msgid "Move your languages and translations from another multilingual plugin. Your posts, pages, products and their addresses stay as they are: Tonguana only records which language each one is in and which ones are translations of each other. You can import again at any time; nothing is duplicated."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:132
+msgid "No data from WPML, Polylang or TranslatePress was found on this site."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:142
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:151
+msgid "Unknown source."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:177
+msgid "default"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Migration/ImportScreen.php:181
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#. translators: %s: list of languages.
+#: src/Migration/ImportScreen.php:183
+#, php-format
+msgid "Languages: %s"
+msgstr ""
+
+#. translators: %d: number of groups.
+#: src/Migration/ImportScreen.php:185
+#, php-format
+msgid "%d post, page or product (with its translations)"
+msgid_plural "%d posts, pages or products (with their translations)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of groups.
+#: src/Migration/ImportScreen.php:187
+#, php-format
+msgid "%d category, tag or other term (with its translations)"
+msgid_plural "%d categories, tags or other terms (with their translations)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of site title/tagline translations, 2: number of menus.
+#: src/Migration/ImportScreen.php:189
+#, php-format
+msgid "Site title and tagline translations: %1$d. Menus per language: %2$d."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:190
+msgid "Addresses: ?lang=fr"
+msgstr ""
+
+#: src/Migration/ImportScreen.php:190
+msgid "Addresses: example.com/fr/"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Migration/ImportScreen.php:198
+#, php-format
+msgid "Import from %s"
+msgstr ""
+
+#: src/Migration/ImportScreen.php:209
+msgid "Languages and settings"
+msgstr ""
+
+#: src/Migration/ImportScreen.php:210
+msgid "Posts, pages and products"
+msgstr ""
+
+#: src/Migration/ImportScreen.php:211
+msgid "Categories, tags and other terms"
+msgstr ""
+
+#: src/Migration/ImportScreen.php:212
+msgid "Site title, tagline and menus"
+msgstr ""
+
+#: src/Migration/ImportScreen.php:216
+msgid "Importing…"
+msgstr ""
+
+#. translators: 1: done, 2: total.
+#: src/Migration/ImportScreen.php:220
+#, php-format
+msgid ": %1$d of %2$d"
+msgstr ""
+
+#: src/Migration/ImportScreen.php:222
+msgid "Keep this page open; it continues by itself."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:226
+msgid "Continue"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Migration/ImportScreen.php:243
+#, php-format
+msgid "Imported from %s."
+msgstr ""
+
+#. translators: 1: languages, 2: posts, 3: groups of posts, 4: terms, 5: groups of terms, 6: strings, 7: menus.
+#: src/Migration/ImportScreen.php:247
+#, php-format
+msgid "%1$d new languages; %2$d posts, pages and products in %3$d translation groups; %4$d terms in %5$d groups; %6$d site title and tagline translations; %7$d menus."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: src/Migration/ImportScreen.php:260
+#, php-format
+msgid "Deactivate %s now: Tonguana takes over."
+msgstr ""
+
+#: src/Migration/ImportScreen.php:264
+msgid "Not imported:"
+msgstr ""
+
+#. translators: 1: language code, 2: reason.
+#: src/Migration/Migrator.php:263
+#, php-format
+msgid "Language \"%1$s\" was not imported: %2$s"
+msgstr ""
+
+#. translators: %s: language code.
+#: src/Migration/Migrator.php:349
+#, php-format
+msgid "In a language that was not imported (%s)"
+msgstr ""
+
+#: src/Migration/Migrator.php:355
+#: src/Migration/Migrator.php:366
+msgid "No longer exists"
+msgstr ""
+
+#. translators: %s: post type.
+#: src/Migration/Migrator.php:360
+#, php-format
+msgid "Post type \"%s\" is not translated (enable it in Settings and import again)"
+msgstr ""
+
+#. translators: %s: taxonomy.
+#: src/Migration/Migrator.php:371
+#, php-format
+msgid "Taxonomy \"%s\" is not translated (enable it in Settings and import again)"
+msgstr ""
+
+#: src/Migration/PolylangSource.php:88
+msgid "Polylang used a separate domain or subdomain for each language. Tonguana uses /fr/ folders; domains per language are a Tonguana Pro feature. Set up redirects from the old domains."
+msgstr ""
+
+#: src/Migration/PolylangSource.php:91
+msgid "Polylang put the default language in the URL too (/en/). Tonguana serves the default language without a prefix; /en/ addresses still open the same pages."
+msgstr ""
+
+#: src/Migration/TranslatePressSource.php:99
+msgid "TranslatePress put the default language in the URL too (/en/). Tonguana serves the default language without a prefix; /en/ addresses still open the same pages."
+msgstr ""
+
+#: src/Migration/TranslatePressSource.php:166
+msgid "TranslatePress kept one page for all languages; each language now has its own page, linked to the original and with the same address. Edit translations on the side-by-side screen from now on."
+msgstr ""
+
+#: src/Migration/TranslatePressSource.php:167
+msgid "Translated categories and tags get their own slug, from their translated name, so their archive addresses in other languages change (for example /fr/category/actualites/). Add redirects if those pages are linked from elsewhere."
+msgstr ""
+
+#. translators: %s: language code.
+#: src/Migration/TranslatePressSource.php:289
+#, php-format
+msgid "Nothing translated in TranslatePress (%s): no version created"
+msgstr ""
+
+#. translators: %s: language code.
+#: src/Migration/TranslatePressSource.php:337
+#, php-format
+msgid "Term name not translated in TranslatePress (%s)"
+msgstr ""
+
+#: src/Migration/WpmlSource.php:114
+msgid "WPML used a separate domain for each language. Tonguana uses /fr/ folders; domains per language are a Tonguana Pro feature. Set up redirects from the old domains."
+msgstr ""
+
+#: src/Migration/WpmlSource.php:117
+msgid "WPML put the default language in the URL too (/en/). Tonguana serves the default language without a prefix; /en/ addresses still open the same pages."
+msgstr ""
+
+#: src/Rest/RestApi.php:169
+msgid "Language code of the item."
+msgstr ""
+
+#: src/Rest/RestApi.php:184
+msgid "Ids of the item's language versions, by language code, the item itself included."
+msgstr ""
+
+#: src/Rest/RestApi.php:203
+msgid "Limit results to one language, or \"all\" for every language."
+msgstr ""
+
+#: src/Rest/RestApi.php:311
+msgid "Not found."
+msgstr ""
+
+#: src/Translation/Segmenter.php:47
+msgid "Title"
+msgstr ""
+
+#: src/Translation/Segmenter.php:48
+msgid "Excerpt"
+msgstr ""
+
+#: src/Translation/Segmenter.php:310
+msgid "Text"
+msgstr ""
+
+#: src/Translation/TranslationRepository.php:201
+msgid "Another translation of this content already uses that language."
+msgstr ""
+
+#: src/Translation/TranslationRepository.php:231
+msgid "Both items need a language before they can be linked as translations."
+msgstr ""
+
+#: src/Translation/TranslationRepository.php:240
+msgid "This content already has a translation in that language."
+msgstr ""
+
+#: src/Translation/TranslationRepository.php:266
+msgid "Each item can only appear once in a translation group."
+msgstr ""
+
+#: src/Translation/TranslationRepository.php:592
+msgid "Invalid object id."
+msgstr ""
+
+#: src/Translation/TranslationRepository.php:613
+msgid "Unsupported object type."
+msgstr ""
+
+#: src/Translation/TranslationRepository.php:620
+msgid "The translation could not be saved."
+msgstr ""
+
+#: src/Translation/Translator.php:300
+msgid "You are not allowed to create this translation."
+msgstr ""
+
+#: src/WooCommerce/Attributes.php:100
+msgid "WooCommerce attributes"
+msgstr ""
+
+#. translators: %s: language name.
+#: src/WooCommerce/Attributes.php:179
+#: src/WooCommerce/Attributes.php:222
+#, php-format
+msgid "Name in %s"
+msgstr ""
+
+#. translators: %d: number of pages.
+#: src/WooCommerce/PagesAdmin.php:143
+#, php-format
+msgid "WooCommerce: %d shop page (cart, checkout, my account…) has no translation yet, so shoppers would see it in the default language."
+msgid_plural "WooCommerce: %d shop pages (cart, checkout, my account…) have no translation yet, so shoppers would see them in the default language."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/WooCommerce/PagesAdmin.php:146
+msgid "Create the missing translations"
+msgstr ""
+
+#: src/WooCommerce/Products.php:204
+msgid "You are not allowed to translate this product."
+msgstr ""
+
+#: src/WooCommerce/Products.php:227
+msgid "That is not a product."
+msgstr ""
+
+#: src/WooCommerce/Products.php:246
+msgid "The product could not be copied."
+msgstr ""
+
+#: tonguana.php:38
+msgid "Tonguana Pro includes everything in Tonguana, so this copy is switched off. You can deactivate and delete it: your languages and translations stay."
+msgstr ""
+
+#. translators: 1: minimum PHP version, 2: minimum WordPress version.
+#: tonguana.php:64
+#, php-format
+msgid "Tonguana needs PHP %1$s and WordPress %2$s or newer. It has not been loaded."
+msgstr ""
+
+#: assets/js/switcher-block.js:33
+msgid "Switcher settings"
+msgstr ""
+
+#: assets/js/switcher-block.js:47
+msgid "Native name (Français)"
+msgstr ""
+
+#: assets/js/switcher-block.js:59
+msgid "Hide languages without a translation of this page"
+msgstr ""
+
+#: assets/js/switcher-block.js:60
+msgid "Otherwise they link to that language’s home page."
+msgstr ""

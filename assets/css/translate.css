@@ -1,0 +1,7 @@
+/* Tonguana: side-by-side translation screen. */
+.tonguana-translate__table td{vertical-align:top;width:50%}
+.tonguana-translate__source div{white-space:pre-wrap;word-break:break-word;font-family:Consolas,Monaco,monospace;font-size:13px;color:#3c434a}
+.tonguana-translate__label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#646970;margin-bottom:4px}
+.tonguana-translate__table tr.is-missing td{background:#fcf9e8}
+.tonguana-translate__flag{display:block;color:#996800;font-size:12px;margin-top:4px}
+.tonguana-translate__mt{margin:1em 0}

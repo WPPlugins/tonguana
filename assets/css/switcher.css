@@ -1,0 +1,30 @@
+/* Tonguana: language switcher. Minimal, theme-friendly defaults. */
+.tonguana-switcher__list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25em 1em;
+}
+.tonguana-switcher__link[aria-current="true"] {
+	font-weight: 700;
+	text-decoration: none;
+}
+.tonguana-switcher--dropdown {
+	position: relative;
+	display: inline-block;
+}
+.tonguana-switcher__summary {
+	cursor: pointer;
+}
+.tonguana-switcher--dropdown .tonguana-switcher__list {
+	position: absolute;
+	z-index: 100;
+	inset-inline-start: 0;
+	flex-direction: column;
+	min-width: 100%;
+	padding: 0.5em 0.75em;
+	background: var(--wp--preset--color--base, #fff);
+	border: 1px solid currentColor;
+}

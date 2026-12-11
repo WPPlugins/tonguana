@@ -1,0 +1,38 @@
+/* Tonguana: browser-language suggestion. */
+.tonguana-suggest {
+	position: fixed;
+	inset-inline-end: 1rem;
+	bottom: 1rem;
+	z-index: 99999;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	max-width: calc(100vw - 2rem);
+	padding: 0.5rem 0.5rem 0.5rem 1rem;
+	background: #fff;
+	color: #1e1e1e;
+	border: 1px solid #1e1e1e;
+	border-radius: 999px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+	font-size: 1rem;
+	line-height: 1.4;
+}
+.tonguana-suggest__link {
+	color: inherit;
+	font-weight: 600;
+}
+.tonguana-suggest__close {
+	min-width: 2rem;
+	min-height: 2rem;
+	border: 0;
+	border-radius: 50%;
+	background: transparent;
+	color: inherit;
+	font-size: 1.25rem;
+	line-height: 1;
+	cursor: pointer;
+}
+.tonguana-suggest__close:hover,
+.tonguana-suggest__close:focus-visible {
+	background: #f0f0f0;
+}
